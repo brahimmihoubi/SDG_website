@@ -5,32 +5,32 @@ import { Users, Code, Palette, Camera, CalendarCheck, Trophy } from 'lucide-reac
 const departments: Department[] = [
   {
     title: "Administration Team",
-    description: "Exploring intelligent systems, from neural networks to real-world AI solutions",
+    description: "Managing SDG operations, ensuring smooth workflow, and coordinating between all departments.",
     icon: <Users className="w-12 h-12 text-blue-600" />
   },
   {
     title: "Development Team",
-    description: "Building responsive, modern apps and platforms for tomorrow's users",
+    description: "Building innovative software solutions, from web and mobile apps to backend systems.",
     icon: <Code className="w-12 h-12 text-blue-600" />
   },
   {
     title: "Design Team",
-    description: "Blending tech and art to deliver interactive, human-centered experiences",
+    description: "Crafting visually stunning interfaces and user experiences that captivate and engage.",
     icon: <Palette className="w-12 h-12 text-blue-600" />
   },
   {
     title: "Media Team",
-    description: "We drive the club's visibility and impact by creating creative campaigns, managing social media",
+    description: "Boosting our digital presence through creative content, photography, and social media management.",
     icon: <Camera className="w-12 h-12 text-blue-600" />
   },
   {
       title: "Organization Team",
-      description: "Protecting digital assets and learning the art of defensive programming",
+      description: "Planning and executing successful events, workshops, and hackathons with precision.",
       icon: <CalendarCheck className="w-12 h-12 text-blue-600" />
   },
   {
     title: "Competitive Team",
-    description: "Solving complex algorithmic problems and participating in hackathons",
+    description: "Training for coding competitions and solving complex algorithmic challenges.",
     icon: <Trophy className="w-12 h-12 text-blue-600" />
   }
 ];
