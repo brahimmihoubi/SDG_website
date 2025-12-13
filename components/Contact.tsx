@@ -56,22 +56,22 @@ export const Contact: React.FC = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="flex flex-col">
                   <label className="text-gray-500 text-sm mb-1">First Name</label>
-                  <input type="text" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="" />
+                  <input type="text" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="First Name" />
                 </div>
                 <div className="flex flex-col">
                    <label className="text-gray-500 text-sm mb-1">Last Name</label>
-                   <input type="text" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="Doe" />
+                   <input type="text" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="Last Name" />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="flex flex-col">
                    <label className="text-gray-500 text-sm mb-1">Email</label>
-                   <input type="email" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="" />
+                   <input type="email" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="newmember@gmail.com" />
                 </div>
                 <div className="flex flex-col">
                    <label className="text-gray-500 text-sm mb-1">Phone Number</label>
-                   <input type="tel" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="+1 012 3456 789" />
+                   <input type="tel" className="border-b border-gray-300 py-2 focus:outline-none focus:border-blue-700 transition-colors" placeholder="+213555555555" />
                 </div>
               </div>
 
