@@ -23,6 +23,7 @@ export interface Member {
   role: string;
   description: string;
   initials: string;
+  image?: string;
 }
 
 export interface Partner {
