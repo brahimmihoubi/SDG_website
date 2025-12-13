@@ -109,16 +109,16 @@ const MemberCard: React.FC<{ member: Member; index: number }> = ({ member, index
 
   return (
     <div className="bg-white rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center hover:transform hover:scale-105 transition-all">
-      <div className="w-48 h-48 mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg border-4 border-white relative group">
+      <div className="w-32 h-32 rounded-full overflow-hidden mb-6 border-4 border-white shadow-lg relative group mx-auto">
         {member.image && !imageError ? (
           <img 
             src={member.image} 
             alt={member.name} 
-            className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
             onError={() => setImageError(true)}
           />
         ) : (
-          <div className="w-full h-full bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center text-blue-600 font-bold text-4xl">
+          <div className="w-full h-full bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center text-blue-600 font-bold text-3xl">
             {member.initials}
           </div>
         )}
