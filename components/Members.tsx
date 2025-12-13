@@ -85,11 +85,11 @@ export const Members: React.FC = () => {
         
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
           {members.map((member, index) => (
-            <div key={index} className="bg-white rounded-2xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center hover:transform hover:scale-105 transition-all">
-              <div className="w-20 h-20 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-xl mb-6">
+            <div key={index} className="bg-white rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 flex flex-col items-center text-center hover:transform hover:scale-105 transition-all">
+              <div className="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-lg mb-4">
                 {member.initials}
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-1 flex items-center gap-2">
+              <h3 className="text-base font-bold text-gray-900 mb-1 flex items-center gap-2 flex-wrap justify-center">
                 {member.name}
                 {index === 0 && <span>⭐⭐⭐</span>}
                 {index === 1 && <span>⭐⭐⭐</span>}
@@ -104,10 +104,10 @@ export const Members: React.FC = () => {
                 {index === 10 && <span>⭐</span>}
                 {index === 11 && <span>⭐</span>}
               </h3>
-              <p className="text-xs text-gray-500 font-semibold uppercase tracking-wider mb-4">
+              <p className="text-xs text-gray-500 font-semibold uppercase tracking-wider mb-3">
                 {member.role}
               </p>
-              <p className="text-gray-500 text-sm leading-relaxed">
+              <p className="text-gray-500 text-xs leading-relaxed">
                 {member.description}
               </p>
             </div>
