@@ -20,7 +20,7 @@ export const About: React.FC = () => {
         <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                  <img 
-                    src="/ALL_TEAM.jpeg" 
+                    src="/SDGTEAM.JPG" 
                     alt="SDG Group Members" 
                     className="w-full h-auto object-cover"
                 />
