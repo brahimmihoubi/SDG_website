@@ -7,14 +7,14 @@ const members: Member[] = [
     name: "Mihoubi Brahim",
     role: "President • M1 ISE",
     description: "Master’s level student in Information Systems Engineering. He is a Flutter developer with strong experience in mobile and web frontend development, working with TypeScript and Linux environments. He also has solid UI and design skills. As President of SDG, he leads with technical vision and a strong passion for software development..",
-    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop"
+    image: "/barhoum.JPG"
   },
   {
     initials: "AB",
     name: "Achraf Bara",
     role: "Vice President • 4th year MDCN",
     description: "4th-year medical student serving as Vice President. He also works as a marketer, contributing strategic communication and outreach skills alongside his academic background in medicine.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+    image: "/Achraf.JPG"
   },
   {
     initials: "HS",
@@ -28,7 +28,7 @@ const members: Member[] = [
     name: "Aymen Merad",
     role: "Development Leader • M2 DEWT",
     description: "Master’s level student in Data Engineering and Web Technologies. He is a full-stack web developer with a strong focus on backend development using Django, and he leads the development team, driving architecture, implementation, and technical direction.",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop"
+    image: "/Aymen.JPG"
   },
   {
     initials: "GS",
@@ -70,7 +70,7 @@ const members: Member[] = [
     name: "Nidhal Guenich",
     role: "Media Team Sub-Leader • M1 ECH",   
     description: "Master’s level student in Environmental Chemistry. He specializes in scriptwriting for media content, has strong photography skills, and serves as Sub-Leader of the media team, supporting creative direction and content production.",
-    image: "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=400&h=400&fit=crop"
+    image: "/Nidhal.JPG"
   },
   {
     initials: "AB",
